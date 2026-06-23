@@ -1,0 +1,14 @@
+C:\Users\Alumno\TPRepaso\tl1-tp11-repaso-2026-VickyNac\obj\Debug\net8.0\tl1-tp11-repaso-2026-VickyNac.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alumno\TPRepaso\tl1-tp11-repaso-2026-VickyNac\obj\Debug\net8.0\tl1-tp11-repaso-2026-VickyNac.AssemblyInfoInputs.cache
+C:\Users\Alumno\TPRepaso\tl1-tp11-repaso-2026-VickyNac\obj\Debug\net8.0\tl1-tp11-repaso-2026-VickyNac.AssemblyInfo.cs
+C:\Users\Alumno\TPRepaso\tl1-tp11-repaso-2026-VickyNac\obj\Debug\net8.0\tl1-tp11-repaso-2026-VickyNac.csproj.CoreCompileInputs.cache
+C:\Users\Alumno\TPRepaso\tl1-tp11-repaso-2026-VickyNac\bin\Debug\net8.0\tl1-tp11-repaso-2026-VickyNac.exe
+C:\Users\Alumno\TPRepaso\tl1-tp11-repaso-2026-VickyNac\bin\Debug\net8.0\tl1-tp11-repaso-2026-VickyNac.deps.json
+C:\Users\Alumno\TPRepaso\tl1-tp11-repaso-2026-VickyNac\bin\Debug\net8.0\tl1-tp11-repaso-2026-VickyNac.runtimeconfig.json
+C:\Users\Alumno\TPRepaso\tl1-tp11-repaso-2026-VickyNac\bin\Debug\net8.0\tl1-tp11-repaso-2026-VickyNac.dll
+C:\Users\Alumno\TPRepaso\tl1-tp11-repaso-2026-VickyNac\bin\Debug\net8.0\tl1-tp11-repaso-2026-VickyNac.pdb
+C:\Users\Alumno\TPRepaso\tl1-tp11-repaso-2026-VickyNac\obj\Debug\net8.0\tl1-tp11-repaso-2026-VickyNac.dll
+C:\Users\Alumno\TPRepaso\tl1-tp11-repaso-2026-VickyNac\obj\Debug\net8.0\refint\tl1-tp11-repaso-2026-VickyNac.dll
+C:\Users\Alumno\TPRepaso\tl1-tp11-repaso-2026-VickyNac\obj\Debug\net8.0\tl1-tp11-repaso-2026-VickyNac.pdb
+C:\Users\Alumno\TPRepaso\tl1-tp11-repaso-2026-VickyNac\obj\Debug\net8.0\tl1-tp11-repaso-2026-VickyNac.genruntimeconfig.cache
+C:\Users\Alumno\TPRepaso\tl1-tp11-repaso-2026-VickyNac\obj\Debug\net8.0\ref\tl1-tp11-repaso-2026-VickyNac.dll
